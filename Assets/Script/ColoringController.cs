@@ -444,7 +444,7 @@ public class ColoringController : MonoBehaviour
         if (isPerfect)
         {
             UnlockGalleryImage();
-            victoryText.text = "Идеально! \nРисунок добавлен в галерею!";
+            victoryText.text = "Идеально!";
         }
         else
         {

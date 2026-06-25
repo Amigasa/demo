@@ -46,7 +46,7 @@ public class KnopkiMenu : MonoBehaviour
 
     public void StartTutorial()
     {
-        SceneManager.LoadScene(14);
+        SceneManager.LoadScene(6);
     }
 
     public void BackFromGallery()

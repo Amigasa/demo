@@ -121,7 +121,7 @@ public class SimpleSlotManager : MonoBehaviour
             int totalStars = CountTotalStars(slotIndex);
 
             slotUI.slotNameText.text = slotName;
-            slotUI.progressText.text = $"Уровней: {completedLevels}/16\nЗвезд: {totalStars}/48";
+            slotUI.progressText.text = $"Уровней: {completedLevels}/2\nЗвезд: {totalStars}/6";
             slotUI.deleteButton.SetActive(true);
         }
         else
